@@ -1,0 +1,8 @@
+[mysql]
+
+host     = 127.0.0.1
+port     = 3306
+schema   = zk_attendance_db
+user     = DICT6
+password = +EBrE0AY$nib
+timeout  = 10
