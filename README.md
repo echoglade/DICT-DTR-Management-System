@@ -158,11 +158,3 @@ conn.disconnect()
 
 ---
 
-## Next Steps (Step-by-Step Build Plan)
-
-- [ ] Step 3: Wire SQLite DAO (employee CRUD, DTR records)
-- [ ] Step 4: ZKTeco attendance sync (live biometrics pull)
-- [ ] Step 5: PDF export with ReportLab (official CSF-48 layout)
-- [ ] Step 6: Login screen with session management
-- [ ] Step 7: Undertime/overtime computation engine
-- [ ] Step 8: Reports & export (Excel, CSV)
